@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use the data, the programs or the chart, please cite it."
+title: "Is it really saved? What 68 safe-save functions leave behind when space runs short"
+type: dataset
+version: "1.0"
+date-released: "2026-12-29"
+authors:
+  - family-names: Husain
+    given-names: Ali
+    website: "https://gallowforge.dev/"
+repository-code: "https://github.com/gallowforge/is-it-really-saved"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords: [atomic write, safe save, short write, ENOSPC, disk full, data loss, reliability]

@@ -1,0 +1,369 @@
+function	version	language	way	tests	condition	file_after	said	runs	reported
+write-file-atomic	8.0.0	JavaScript (Node.js)	async	1	room	new	success	10	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	async	1	short4096	cut	success	10	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	async	1	fsize	old	ended by the signal	10	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	async	1	fullDisk	old	error	10	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	async	2	room	new	success	14	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	async	2	short4096	cut	success	14	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	async	2	fsize	old	ended by the signal	14	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	async	2	fullDisk	old	error	14	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	sync	1	room	new	success	5	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	sync	1	short4096	cut	success	5	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	sync	1	fsize	cut	success	5	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	sync	1	fullDisk	old	error	5	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	sync	2	room	new	success	7	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	sync	2	short4096	cut	success	7	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	sync	2	fsize	cut	success	11	https://github.com/npm/write-file-atomic/pull/250
+write-file-atomic	8.0.0	JavaScript (Node.js)	sync	2	fullDisk	old	error	7	https://github.com/npm/write-file-atomic/pull/250
+atomically	2.1.1	JavaScript (Node.js)	async	1	room	new	success	10	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	async	1	short4096	cut	success	10	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	async	1	fsize	old	ended by the signal	10	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	async	1	fullDisk	old	error	10	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	async	2	room	new	success	14	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	async	2	short4096	cut	success	14	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	async	2	fsize	old	ended by the signal	14	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	async	2	fullDisk	old	error	14	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	sync	1	room	new	success	5	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	sync	1	short4096	cut	success	5	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	sync	1	fsize	cut	success	5	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	sync	1	fullDisk	old	error	5	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	sync	2	room	new	success	7	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	sync	2	short4096	cut	success	7	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	sync	2	fsize	cut	success	11	https://github.com/fabiospampinato/atomically/pull/18
+atomically	2.1.1	JavaScript (Node.js)	sync	2	fullDisk	old	error	7	https://github.com/fabiospampinato/atomically/pull/18
+cacache	21.0.2	JavaScript (Node.js)	put.stream	1	room	new	success	5	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put.stream	1	short4096	cut	success	5	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put.stream	1	fsize	cut	success	5	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put.stream	1	fullDisk	old	error	5	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put.stream	2	room	new	success	7	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put.stream	2	short4096	cut	success	7	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put.stream	2	fsize	cut	success	7	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put.stream	2	fullDisk	old	error	7	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put	1	room	new	success	5	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put	1	short4096	old	error	5	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put	1	fsize	old	error	5	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put	1	fullDisk	old	error	5	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put	2	room	new	success	7	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put	2	short4096	old	error	7	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put	2	fsize	old	error	7	https://github.com/npm/cacache/pull/357
+cacache	21.0.2	JavaScript (Node.js)	put	2	fullDisk	old	error	7	https://github.com/npm/cacache/pull/357
+fs-write-stream-atomic	1.0.10	JavaScript (Node.js)		1	room	new	success	5	
+fs-write-stream-atomic	1.0.10	JavaScript (Node.js)		1	short4096	old	error	5	
+fs-write-stream-atomic	1.0.10	JavaScript (Node.js)		1	fsize	old	error	5	
+fs-write-stream-atomic	1.0.10	JavaScript (Node.js)		1	fullDisk	old	error	5	
+fs-write-stream-atomic	1.0.10	JavaScript (Node.js)		2	room	new	success	7	
+fs-write-stream-atomic	1.0.10	JavaScript (Node.js)		2	short4096	old	error	7	
+fs-write-stream-atomic	1.0.10	JavaScript (Node.js)		2	fsize	old	error	7	
+fs-write-stream-atomic	1.0.10	JavaScript (Node.js)		2	fullDisk	old	error	7	
+steno	4.0.2	JavaScript (Node.js)		1	room	new	success	5	
+steno	4.0.2	JavaScript (Node.js)		1	short4096	old	error	5	
+steno	4.0.2	JavaScript (Node.js)		1	fsize	old	error	5	
+steno	4.0.2	JavaScript (Node.js)		1	fullDisk	old	error	5	
+steno	4.0.2	JavaScript (Node.js)		2	room	new	success	7	
+steno	4.0.2	JavaScript (Node.js)		2	short4096	old	error	7	
+steno	4.0.2	JavaScript (Node.js)		2	fsize	old	error	7	
+steno	4.0.2	JavaScript (Node.js)		2	fullDisk	old	error	7	
+lowdb	8.0.3	JavaScript (Node.js)		1	room	new	success	5	
+lowdb	8.0.3	JavaScript (Node.js)		1	short4096	old	error	5	
+lowdb	8.0.3	JavaScript (Node.js)		1	fsize	old	error	5	
+lowdb	8.0.3	JavaScript (Node.js)		1	fullDisk	old	error	5	
+lowdb	8.0.3	JavaScript (Node.js)		2	room	new	success	7	
+lowdb	8.0.3	JavaScript (Node.js)		2	short4096	old	error	7	
+lowdb	8.0.3	JavaScript (Node.js)		2	fsize	old	error	7	
+lowdb	8.0.3	JavaScript (Node.js)		2	fullDisk	old	error	7	
+@deepseek-ai/dsh-atomic-write	0.0.1-rc.1	JavaScript (Node.js)		1	room	new	success	5	
+@deepseek-ai/dsh-atomic-write	0.0.1-rc.1	JavaScript (Node.js)		1	short4096	old	error	5	
+@deepseek-ai/dsh-atomic-write	0.0.1-rc.1	JavaScript (Node.js)		1	fsize	old	error	5	
+@deepseek-ai/dsh-atomic-write	0.0.1-rc.1	JavaScript (Node.js)		1	fullDisk	old	error	5	
+@deepseek-ai/dsh-atomic-write	0.0.1-rc.1	JavaScript (Node.js)		2	room	new	success	7	
+@deepseek-ai/dsh-atomic-write	0.0.1-rc.1	JavaScript (Node.js)		2	short4096	old	error	7	
+@deepseek-ai/dsh-atomic-write	0.0.1-rc.1	JavaScript (Node.js)		2	fsize	old	error	7	
+@deepseek-ai/dsh-atomic-write	0.0.1-rc.1	JavaScript (Node.js)		2	fullDisk	old	error	7	
+jupyter_server atomic_writing	2.21.3	Python		1	room	new	success	5	https://github.com/jupyter-server/jupyter_server/pull/1793
+jupyter_server atomic_writing	2.21.3	Python		1	short4096	cut	error	5	https://github.com/jupyter-server/jupyter_server/pull/1793
+jupyter_server atomic_writing	2.21.3	Python		1	fsize	cut	error	5	https://github.com/jupyter-server/jupyter_server/pull/1793
+jupyter_server atomic_writing	2.21.3	Python		1	fullDisk	old	error	5	https://github.com/jupyter-server/jupyter_server/pull/1793
+jupyter_server atomic_writing	2.21.3	Python		2	room	new	success	10	https://github.com/jupyter-server/jupyter_server/pull/1793
+jupyter_server atomic_writing	2.21.3	Python		2	short4096	cut	error	10	https://github.com/jupyter-server/jupyter_server/pull/1793
+jupyter_server atomic_writing	2.21.3	Python		2	fsize	cut	error	10	https://github.com/jupyter-server/jupyter_server/pull/1793
+jupyter_server atomic_writing	2.21.3	Python		2	fullDisk	old	error	10	https://github.com/jupyter-server/jupyter_server/pull/1793
+boltons atomic_save	26.2.0	Python		1	room	new	success	5	
+boltons atomic_save	26.2.0	Python		1	short4096	old	error	5	
+boltons atomic_save	26.2.0	Python		1	fsize	old	error	5	
+boltons atomic_save	26.2.0	Python		1	fullDisk	old	error	5	
+boltons atomic_save	26.2.0	Python		2	room	new	success	10	
+boltons atomic_save	26.2.0	Python		2	short4096	old	error	10	
+boltons atomic_save	26.2.0	Python		2	fsize	old	error	10	
+boltons atomic_save	26.2.0	Python		2	fullDisk	old	error	10	
+atomicwrites	1.4.1	Python		1	room	new	success	5	
+atomicwrites	1.4.1	Python		1	short4096	old	error	5	
+atomicwrites	1.4.1	Python		1	fsize	old	error	5	
+atomicwrites	1.4.1	Python		1	fullDisk	old	error	5	
+atomicwrites	1.4.1	Python		2	room	new	success	10	
+atomicwrites	1.4.1	Python		2	short4096	old	error	10	
+atomicwrites	1.4.1	Python		2	fsize	old	error	10	
+atomicwrites	1.4.1	Python		2	fullDisk	old	error	10	
+safer	6.1.0	Python		1	room	new	success	5	
+safer	6.1.0	Python		1	short4096	old	error	5	
+safer	6.1.0	Python		1	fsize	old	error	5	
+safer	6.1.0	Python		1	fullDisk	old	error	5	
+safer	6.1.0	Python		2	room	new	success	10	
+safer	6.1.0	Python		2	short4096	old	error	10	
+safer	6.1.0	Python		2	fsize	old	error	10	
+safer	6.1.0	Python		2	fullDisk	old	error	10	
+setuptools PKG-INFO writer	84.2.1	Python		1	room	new	success	5	
+setuptools PKG-INFO writer	84.2.1	Python		1	short4096	old	error	5	
+setuptools PKG-INFO writer	84.2.1	Python		1	fsize	old	error	5	
+setuptools PKG-INFO writer	84.2.1	Python		1	fullDisk	old	error	5	
+setuptools PKG-INFO writer	84.2.1	Python		2	room	new	success	10	
+setuptools PKG-INFO writer	84.2.1	Python		2	short4096	old	error	10	
+setuptools PKG-INFO writer	84.2.1	Python		2	fsize	old	error	10	
+setuptools PKG-INFO writer	84.2.1	Python		2	fullDisk	old	error	10	
+atomicfile	1.0.1	Python		1	room	new	success	5	
+atomicfile	1.0.1	Python		1	short4096	old	error	5	
+atomicfile	1.0.1	Python		1	fsize	old	error	5	
+atomicfile	1.0.1	Python		1	fullDisk	old	error	5	
+atomicfile	1.0.1	Python		2	room	new	success	10	
+atomicfile	1.0.1	Python		2	short4096	old	error	10	
+atomicfile	1.0.1	Python		2	fsize	old	error	10	
+atomicfile	1.0.1	Python		2	fullDisk	old	error	10	
+CPython importlib _write_atomic	3.14.10, 3.15.3	Python		1	room	new	success	8	
+CPython importlib _write_atomic	3.14.10, 3.15.3	Python		1	short4096	old	error	8	
+CPython importlib _write_atomic	3.14.10, 3.15.3	Python		1	fsize	old	error	8	
+CPython importlib _write_atomic	3.14.10, 3.15.3	Python		1	fullDisk	old	error	8	
+CPython importlib _write_atomic	3.14.10, 3.15.3	Python		2	room	new	success	8	
+CPython importlib _write_atomic	3.14.10, 3.15.3	Python		2	short4096	old	error	8	
+CPython importlib _write_atomic	3.14.10, 3.15.3	Python		2	fsize	old	error	8	
+CPython importlib _write_atomic	3.14.10, 3.15.3	Python		2	fullDisk	old	error	8	
+natefinch/atomic	1.0.1	Go		1	room	new	success	8	
+natefinch/atomic	1.0.1	Go		1	short4096	old	error	8	
+natefinch/atomic	1.0.1	Go		1	fsize	old	error	4	
+natefinch/atomic	1.0.1	Go		1	fullDisk	old	error	4	
+natefinch/atomic	1.0.1	Go		2	room	new	success	9	
+natefinch/atomic	1.0.1	Go		2	short4096	old	error	9	
+natefinch/atomic	1.0.1	Go		2	fsize	old	error	9	
+natefinch/atomic	1.0.1	Go		2	fullDisk	old	error	9	
+dchest/safefile	855e8d98f185	Go		1	room	new	success	8	
+dchest/safefile	855e8d98f185	Go		1	short4096	old	error	8	
+dchest/safefile	855e8d98f185	Go		1	fsize	old	error	4	
+dchest/safefile	855e8d98f185	Go		1	fullDisk	old	error	4	
+dchest/safefile	855e8d98f185	Go		2	room	new	success	9	
+dchest/safefile	855e8d98f185	Go		2	short4096	old	error	9	
+dchest/safefile	855e8d98f185	Go		2	fsize	old	error	9	
+dchest/safefile	855e8d98f185	Go		2	fullDisk	old	error	9	
+tailscale atomicfile	1.106.8	Go		1	room	new	success	8	
+tailscale atomicfile	1.106.8	Go		1	short4096	old	error	8	
+tailscale atomicfile	1.106.8	Go		1	fsize	old	error	4	
+tailscale atomicfile	1.106.8	Go		1	fullDisk	old	error	4	
+tailscale atomicfile	1.106.8	Go		2	room	new	success	9	
+tailscale atomicfile	1.106.8	Go		2	short4096	old	error	9	
+tailscale atomicfile	1.106.8	Go		2	fsize	old	error	9	
+tailscale atomicfile	1.106.8	Go		2	fullDisk	old	error	9	
+prometheus WriteToTextfile	1.25.0	Go		1	room	new	success	8	
+prometheus WriteToTextfile	1.25.0	Go		1	short4096	old	error	8	
+prometheus WriteToTextfile	1.25.0	Go		1	fsize	old	error	4	
+prometheus WriteToTextfile	1.25.0	Go		1	fullDisk	old	error	4	
+prometheus WriteToTextfile	1.25.0	Go		2	room	new	success	9	
+prometheus WriteToTextfile	1.25.0	Go		2	short4096	old	error	9	
+prometheus WriteToTextfile	1.25.0	Go		2	fsize	old	error	9	
+prometheus WriteToTextfile	1.25.0	Go		2	fullDisk	old	error	9	
+containerd/continuity	0.5.0	Go		1	room	new	success	8	
+containerd/continuity	0.5.0	Go		1	short4096	old	error	8	
+containerd/continuity	0.5.0	Go		1	fsize	old	error	4	
+containerd/continuity	0.5.0	Go		1	fullDisk	old	error	4	
+containerd/continuity	0.5.0	Go		2	room	new	success	9	
+containerd/continuity	0.5.0	Go		2	short4096	old	error	9	
+containerd/continuity	0.5.0	Go		2	fsize	old	error	9	
+containerd/continuity	0.5.0	Go		2	fullDisk	old	error	9	
+helm v4 WriteJSONFile	4.3.3	Go		1	room	new	success	8	
+helm v4 WriteJSONFile	4.3.3	Go		1	short4096	old	error	8	
+helm v4 WriteJSONFile	4.3.3	Go		1	fsize	old	error	4	
+helm v4 WriteJSONFile	4.3.3	Go		1	fullDisk	old	error	4	
+helm v4 WriteJSONFile	4.3.3	Go		2	room	new	success	9	
+helm v4 WriteJSONFile	4.3.3	Go		2	short4096	old	error	9	
+helm v4 WriteJSONFile	4.3.3	Go		2	fsize	old	error	9	
+helm v4 WriteJSONFile	4.3.3	Go		2	fullDisk	old	error	9	
+kubernetes AtomicWriter	1.38.0	Go		1	room	new	success	8	
+kubernetes AtomicWriter	1.38.0	Go		1	short4096	old	error	8	
+kubernetes AtomicWriter	1.38.0	Go		1	fsize	old	error	4	
+kubernetes AtomicWriter	1.38.0	Go		1	fullDisk	old	error	4	
+kubernetes AtomicWriter	1.38.0	Go		2	room	new	success	9	
+kubernetes AtomicWriter	1.38.0	Go		2	short4096	old	error	9	
+kubernetes AtomicWriter	1.38.0	Go		2	fsize	old	error	9	
+kubernetes AtomicWriter	1.38.0	Go		2	fullDisk	old	error	9	
+GLib g_file_replace_contents	2.90.3	Rust, C and C++		1	room	new	success	9	https://gitlab.gnome.org/GNOME/glib/-/merge_requests/5589
+GLib g_file_replace_contents	2.90.3	Rust, C and C++		1	short4096	cut	error	9	https://gitlab.gnome.org/GNOME/glib/-/merge_requests/5589
+GLib g_file_replace_contents	2.90.3	Rust, C and C++		1	fsize	cut	error	9	https://gitlab.gnome.org/GNOME/glib/-/merge_requests/5589
+GLib g_file_replace_contents	2.90.3	Rust, C and C++		1	fullDisk	empty	error	9	https://gitlab.gnome.org/GNOME/glib/-/merge_requests/5589
+GLib g_file_replace_contents	2.90.3	Rust, C and C++		2	room	new	success	11	https://gitlab.gnome.org/GNOME/glib/-/merge_requests/5589
+GLib g_file_replace_contents	2.90.3	Rust, C and C++		2	short4096	cut	error	11	https://gitlab.gnome.org/GNOME/glib/-/merge_requests/5589
+GLib g_file_replace_contents	2.90.3	Rust, C and C++		2	fsize	cut	error	11	https://gitlab.gnome.org/GNOME/glib/-/merge_requests/5589
+GLib g_file_replace_contents	2.90.3	Rust, C and C++		2	fullDisk	empty	error	11	https://gitlab.gnome.org/GNOME/glib/-/merge_requests/5589
+LLVM writeToOutput	23.1.8	Rust, C and C++		1	room	new	success	9	https://github.com/llvm/llvm-project/pull/217975
+LLVM writeToOutput	23.1.8	Rust, C and C++		1	short4096	cut	error	9	https://github.com/llvm/llvm-project/pull/217975
+LLVM writeToOutput	23.1.8	Rust, C and C++		1	fsize	old	error	9	https://github.com/llvm/llvm-project/pull/217975
+LLVM writeToOutput	23.1.8	Rust, C and C++		1	fullDisk	empty	error	9	https://github.com/llvm/llvm-project/pull/217975
+LLVM writeToOutput	23.1.8	Rust, C and C++		2	room	new	success	11	https://github.com/llvm/llvm-project/pull/217975
+LLVM writeToOutput	23.1.8	Rust, C and C++		2	short4096	cut	error	11	https://github.com/llvm/llvm-project/pull/217975
+LLVM writeToOutput	23.1.8	Rust, C and C++		2	fsize	old	error	11	https://github.com/llvm/llvm-project/pull/217975
+LLVM writeToOutput	23.1.8	Rust, C and C++		2	fullDisk	empty	error	11	https://github.com/llvm/llvm-project/pull/217975
+GLib g_file_set_contents	2.90.3	Rust, C and C++		1	room	new	success	9	
+GLib g_file_set_contents	2.90.3	Rust, C and C++		1	short4096	old	error	9	
+GLib g_file_set_contents	2.90.3	Rust, C and C++		1	fsize	old	error	9	
+GLib g_file_set_contents	2.90.3	Rust, C and C++		1	fullDisk	old	error	9	
+GLib g_file_set_contents	2.90.3	Rust, C and C++		2	room	new	success	11	
+GLib g_file_set_contents	2.90.3	Rust, C and C++		2	short4096	old	error	11	
+GLib g_file_set_contents	2.90.3	Rust, C and C++		2	fsize	old	error	11	
+GLib g_file_set_contents	2.90.3	Rust, C and C++		2	fullDisk	old	error	11	
+Rust tempfile persist	3.27.0	Rust, C and C++		1	room	new	success	9	
+Rust tempfile persist	3.27.0	Rust, C and C++		1	short4096	old	error	9	
+Rust tempfile persist	3.27.0	Rust, C and C++		1	fsize	old	error	9	
+Rust tempfile persist	3.27.0	Rust, C and C++		1	fullDisk	old	error	9	
+Rust tempfile persist	3.27.0	Rust, C and C++		2	room	new	success	11	
+Rust tempfile persist	3.27.0	Rust, C and C++		2	short4096	old	error	11	
+Rust tempfile persist	3.27.0	Rust, C and C++		2	fsize	old	error	11	
+Rust tempfile persist	3.27.0	Rust, C and C++		2	fullDisk	old	error	11	
+Rust gix-lock	27.0.0	Rust, C and C++		1	room	new	success	9	
+Rust gix-lock	27.0.0	Rust, C and C++		1	short4096	old	error	9	
+Rust gix-lock	27.0.0	Rust, C and C++		1	fsize	old	error	9	
+Rust gix-lock	27.0.0	Rust, C and C++		1	fullDisk	old	error	9	
+Rust gix-lock	27.0.0	Rust, C and C++		2	room	new	success	11	
+Rust gix-lock	27.0.0	Rust, C and C++		2	short4096	old	error	11	
+Rust gix-lock	27.0.0	Rust, C and C++		2	fsize	old	error	11	
+Rust gix-lock	27.0.0	Rust, C and C++		2	fullDisk	old	error	11	
+Rust atomicwrites	0.4.4	Rust, C and C++		1	room	new	success	9	
+Rust atomicwrites	0.4.4	Rust, C and C++		1	short4096	old	error	9	
+Rust atomicwrites	0.4.4	Rust, C and C++		1	fsize	old	error	9	
+Rust atomicwrites	0.4.4	Rust, C and C++		1	fullDisk	old	error	9	
+Rust atomicwrites	0.4.4	Rust, C and C++		2	room	new	success	11	
+Rust atomicwrites	0.4.4	Rust, C and C++		2	short4096	old	error	11	
+Rust atomicwrites	0.4.4	Rust, C and C++		2	fsize	old	error	11	
+Rust atomicwrites	0.4.4	Rust, C and C++		2	fullDisk	old	error	11	
+Rust cargo-util write_atomic	0.3.0	Rust, C and C++		1	room	new	success	9	
+Rust cargo-util write_atomic	0.3.0	Rust, C and C++		1	short4096	old	error	9	
+Rust cargo-util write_atomic	0.3.0	Rust, C and C++		1	fsize	old	error	9	
+Rust cargo-util write_atomic	0.3.0	Rust, C and C++		1	fullDisk	old	error	9	
+Rust cargo-util write_atomic	0.3.0	Rust, C and C++		2	room	new	success	11	
+Rust cargo-util write_atomic	0.3.0	Rust, C and C++		2	short4096	old	error	11	
+Rust cargo-util write_atomic	0.3.0	Rust, C and C++		2	fsize	old	error	11	
+Rust cargo-util write_atomic	0.3.0	Rust, C and C++		2	fullDisk	old	error	11	
+Rust atomic-write-file	0.3.1	Rust, C and C++		1	room	new	success	9	
+Rust atomic-write-file	0.3.1	Rust, C and C++		1	short4096	old	error	9	
+Rust atomic-write-file	0.3.1	Rust, C and C++		1	fsize	old	error	9	
+Rust atomic-write-file	0.3.1	Rust, C and C++		1	fullDisk	old	error	9	
+Rust atomic-write-file	0.3.1	Rust, C and C++		2	room	new	success	11	
+Rust atomic-write-file	0.3.1	Rust, C and C++		2	short4096	old	error	11	
+Rust atomic-write-file	0.3.1	Rust, C and C++		2	fsize	old	error	11	
+Rust atomic-write-file	0.3.1	Rust, C and C++		2	fullDisk	old	error	11	
+AndroidX Core AtomicFile	1.20.0	Java, Kotlin and .NET		1	room	new	success	4	
+AndroidX Core AtomicFile	1.20.0	Java, Kotlin and .NET		1	short4096	old	error	4	
+AndroidX Core AtomicFile	1.20.0	Java, Kotlin and .NET		1	fsize	old	error	4	
+AndroidX Core AtomicFile	1.20.0	Java, Kotlin and .NET		1	fullDisk	old	error	4	
+AndroidX Core AtomicFile	1.20.0	Java, Kotlin and .NET		2	room	new	success	5	
+AndroidX Core AtomicFile	1.20.0	Java, Kotlin and .NET		2	short4096	old	error	5	
+AndroidX Core AtomicFile	1.20.0	Java, Kotlin and .NET		2	fsize	old	error	5	
+AndroidX Core AtomicFile	1.20.0	Java, Kotlin and .NET		2	fullDisk	old	error	5	
+Android framework AtomicFile	17.0.0_r2	Java, Kotlin and .NET		1	room	new	success	4	
+Android framework AtomicFile	17.0.0_r2	Java, Kotlin and .NET		1	short4096	old	error	4	
+Android framework AtomicFile	17.0.0_r2	Java, Kotlin and .NET		1	fsize	old	error	4	
+Android framework AtomicFile	17.0.0_r2	Java, Kotlin and .NET		1	fullDisk	old	error	4	
+Android framework AtomicFile	17.0.0_r2	Java, Kotlin and .NET		2	room	new	success	5	
+Android framework AtomicFile	17.0.0_r2	Java, Kotlin and .NET		2	short4096	old	error	5	
+Android framework AtomicFile	17.0.0_r2	Java, Kotlin and .NET		2	fsize	old	error	5	
+Android framework AtomicFile	17.0.0_r2	Java, Kotlin and .NET		2	fullDisk	old	error	5	
+AndroidX DataStore	1.3.0	Java, Kotlin and .NET		1	room	new	success	4	
+AndroidX DataStore	1.3.0	Java, Kotlin and .NET		1	short4096	old	error	4	
+AndroidX DataStore	1.3.0	Java, Kotlin and .NET		1	fsize	old	error	4	
+AndroidX DataStore	1.3.0	Java, Kotlin and .NET		1	fullDisk	old	error	4	
+AndroidX DataStore	1.3.0	Java, Kotlin and .NET		2	room	new	success	5	
+AndroidX DataStore	1.3.0	Java, Kotlin and .NET		2	short4096	old	error	5	
+AndroidX DataStore	1.3.0	Java, Kotlin and .NET		2	fsize	old	error	5	
+AndroidX DataStore	1.3.0	Java, Kotlin and .NET		2	fullDisk	old	error	5	
+Eclipse JGit LockFile	8.0.0	Java, Kotlin and .NET		1	room	new	success	4	
+Eclipse JGit LockFile	8.0.0	Java, Kotlin and .NET		1	short4096	old	error	4	
+Eclipse JGit LockFile	8.0.0	Java, Kotlin and .NET		1	fsize	old	error	4	
+Eclipse JGit LockFile	8.0.0	Java, Kotlin and .NET		1	fullDisk	old	error	4	
+Eclipse JGit LockFile	8.0.0	Java, Kotlin and .NET		2	room	new	success	5	
+Eclipse JGit LockFile	8.0.0	Java, Kotlin and .NET		2	short4096	old	error	5	
+Eclipse JGit LockFile	8.0.0	Java, Kotlin and .NET		2	fsize	old	error	5	
+Eclipse JGit LockFile	8.0.0	Java, Kotlin and .NET		2	fullDisk	old	error	5	
+Eclipse SafeFileOutputStream	3.25.0	Java, Kotlin and .NET		1	room	new	success	4	
+Eclipse SafeFileOutputStream	3.25.0	Java, Kotlin and .NET		1	short4096	old	error	4	
+Eclipse SafeFileOutputStream	3.25.0	Java, Kotlin and .NET		1	fsize	old	error	4	
+Eclipse SafeFileOutputStream	3.25.0	Java, Kotlin and .NET		1	fullDisk	old	error	4	
+Eclipse SafeFileOutputStream	3.25.0	Java, Kotlin and .NET		2	room	new	success	5	
+Eclipse SafeFileOutputStream	3.25.0	Java, Kotlin and .NET		2	short4096	old	error	5	
+Eclipse SafeFileOutputStream	3.25.0	Java, Kotlin and .NET		2	fsize	old	error	5	
+Eclipse SafeFileOutputStream	3.25.0	Java, Kotlin and .NET		2	fullDisk	old	error	5	
+SIL.Core TempFileForSafeWriting (.NET)	20.1.0	Java, Kotlin and .NET		1	room	new	success	4	
+SIL.Core TempFileForSafeWriting (.NET)	20.1.0	Java, Kotlin and .NET		1	short4096	old	error	4	
+SIL.Core TempFileForSafeWriting (.NET)	20.1.0	Java, Kotlin and .NET		1	fsize	old	error	4	
+SIL.Core TempFileForSafeWriting (.NET)	20.1.0	Java, Kotlin and .NET		1	fullDisk	old	error	4	
+SIL.Core TempFileForSafeWriting (.NET)	20.1.0	Java, Kotlin and .NET		2	room	new	success	5	
+SIL.Core TempFileForSafeWriting (.NET)	20.1.0	Java, Kotlin and .NET		2	short4096	old	error	5	
+SIL.Core TempFileForSafeWriting (.NET)	20.1.0	Java, Kotlin and .NET		2	fsize	old	error	5	
+SIL.Core TempFileForSafeWriting (.NET)	20.1.0	Java, Kotlin and .NET		2	fullDisk	old	error	5	
+Symfony dumpFile	8.2.2	PHP, Ruby, Perl, shell and Swift		1	room	new	success	6	
+Symfony dumpFile	8.2.2	PHP, Ruby, Perl, shell and Swift		1	short4096	old	error	6	
+Symfony dumpFile	8.2.2	PHP, Ruby, Perl, shell and Swift		1	fsize	old	error	6	
+Symfony dumpFile	8.2.2	PHP, Ruby, Perl, shell and Swift		1	fullDisk	old	error	6	
+Symfony dumpFile	8.2.2	PHP, Ruby, Perl, shell and Swift		2	room	new	success	6	
+Symfony dumpFile	8.2.2	PHP, Ruby, Perl, shell and Swift		2	short4096	old	error	6	
+Symfony dumpFile	8.2.2	PHP, Ruby, Perl, shell and Swift		2	fsize	old	error	6	
+Symfony dumpFile	8.2.2	PHP, Ruby, Perl, shell and Swift		2	fullDisk	old	error	6	
+Nette Utils writeAtomic	4.1.7	PHP, Ruby, Perl, shell and Swift		1	room	new	success	6	
+Nette Utils writeAtomic	4.1.7	PHP, Ruby, Perl, shell and Swift		1	short4096	old	error	6	
+Nette Utils writeAtomic	4.1.7	PHP, Ruby, Perl, shell and Swift		1	fsize	old	error	6	
+Nette Utils writeAtomic	4.1.7	PHP, Ruby, Perl, shell and Swift		1	fullDisk	old	error	6	
+Nette Utils writeAtomic	4.1.7	PHP, Ruby, Perl, shell and Swift		2	room	new	success	6	
+Nette Utils writeAtomic	4.1.7	PHP, Ruby, Perl, shell and Swift		2	short4096	old	error	6	
+Nette Utils writeAtomic	4.1.7	PHP, Ruby, Perl, shell and Swift		2	fsize	old	error	6	
+Nette Utils writeAtomic	4.1.7	PHP, Ruby, Perl, shell and Swift		2	fullDisk	old	error	6	
+Rails File.atomic_write	8.1.4.1	PHP, Ruby, Perl, shell and Swift		1	room	new	success	6	
+Rails File.atomic_write	8.1.4.1	PHP, Ruby, Perl, shell and Swift		1	short4096	old	error	6	
+Rails File.atomic_write	8.1.4.1	PHP, Ruby, Perl, shell and Swift		1	fsize	old	error	6	
+Rails File.atomic_write	8.1.4.1	PHP, Ruby, Perl, shell and Swift		1	fullDisk	old	error	6	
+Rails File.atomic_write	8.1.4.1	PHP, Ruby, Perl, shell and Swift		2	room	new	success	6	
+Rails File.atomic_write	8.1.4.1	PHP, Ruby, Perl, shell and Swift		2	short4096	old	error	6	
+Rails File.atomic_write	8.1.4.1	PHP, Ruby, Perl, shell and Swift		2	fsize	old	error	6	
+Rails File.atomic_write	8.1.4.1	PHP, Ruby, Perl, shell and Swift		2	fullDisk	old	error	6	
+RubyGems AtomicFileWriter	4.1.4	PHP, Ruby, Perl, shell and Swift		1	room	new	success	6	
+RubyGems AtomicFileWriter	4.1.4	PHP, Ruby, Perl, shell and Swift		1	short4096	old	error	6	
+RubyGems AtomicFileWriter	4.1.4	PHP, Ruby, Perl, shell and Swift		1	fsize	old	error	6	
+RubyGems AtomicFileWriter	4.1.4	PHP, Ruby, Perl, shell and Swift		1	fullDisk	old	error	6	
+RubyGems AtomicFileWriter	4.1.4	PHP, Ruby, Perl, shell and Swift		2	room	new	success	6	
+RubyGems AtomicFileWriter	4.1.4	PHP, Ruby, Perl, shell and Swift		2	short4096	old	error	6	
+RubyGems AtomicFileWriter	4.1.4	PHP, Ruby, Perl, shell and Swift		2	fsize	old	error	6	
+RubyGems AtomicFileWriter	4.1.4	PHP, Ruby, Perl, shell and Swift		2	fullDisk	old	error	6	
+Ruby PStore ultra_safe	0.3.0	PHP, Ruby, Perl, shell and Swift		1	room	new	success	6	
+Ruby PStore ultra_safe	0.3.0	PHP, Ruby, Perl, shell and Swift		1	short4096	old	error	6	
+Ruby PStore ultra_safe	0.3.0	PHP, Ruby, Perl, shell and Swift		1	fsize	old	error	6	
+Ruby PStore ultra_safe	0.3.0	PHP, Ruby, Perl, shell and Swift		1	fullDisk	old	error	6	
+Ruby PStore ultra_safe	0.3.0	PHP, Ruby, Perl, shell and Swift		2	room	new	success	6	
+Ruby PStore ultra_safe	0.3.0	PHP, Ruby, Perl, shell and Swift		2	short4096	old	error	6	
+Ruby PStore ultra_safe	0.3.0	PHP, Ruby, Perl, shell and Swift		2	fsize	old	error	6	
+Ruby PStore ultra_safe	0.3.0	PHP, Ruby, Perl, shell and Swift		2	fullDisk	old	error	6	
+Perl Path::Tiny spew	0.152	PHP, Ruby, Perl, shell and Swift		1	room	new	success	6	
+Perl Path::Tiny spew	0.152	PHP, Ruby, Perl, shell and Swift		1	short4096	old	error	6	
+Perl Path::Tiny spew	0.152	PHP, Ruby, Perl, shell and Swift		1	fsize	old	error	6	
+Perl Path::Tiny spew	0.152	PHP, Ruby, Perl, shell and Swift		1	fullDisk	old	error	6	
+Perl Path::Tiny spew	0.152	PHP, Ruby, Perl, shell and Swift		2	room	new	success	6	
+Perl Path::Tiny spew	0.152	PHP, Ruby, Perl, shell and Swift		2	short4096	old	error	6	
+Perl Path::Tiny spew	0.152	PHP, Ruby, Perl, shell and Swift		2	fsize	old	error	6	
+Perl Path::Tiny spew	0.152	PHP, Ruby, Perl, shell and Swift		2	fullDisk	old	error	6	
+Perl File::AtomicWrite	1.21	PHP, Ruby, Perl, shell and Swift		1	room	new	success	6	
+Perl File::AtomicWrite	1.21	PHP, Ruby, Perl, shell and Swift		1	short4096	old	error	6	
+Perl File::AtomicWrite	1.21	PHP, Ruby, Perl, shell and Swift		1	fsize	old	error	6	
+Perl File::AtomicWrite	1.21	PHP, Ruby, Perl, shell and Swift		1	fullDisk	old	error	6	
+Perl File::AtomicWrite	1.21	PHP, Ruby, Perl, shell and Swift		2	room	new	success	6	
+Perl File::AtomicWrite	1.21	PHP, Ruby, Perl, shell and Swift		2	short4096	old	error	6	
+Perl File::AtomicWrite	1.21	PHP, Ruby, Perl, shell and Swift		2	fsize	old	error	6	
+Perl File::AtomicWrite	1.21	PHP, Ruby, Perl, shell and Swift		2	fullDisk	old	error	6	
+Swift Foundation .atomic	6.4.4	PHP, Ruby, Perl, shell and Swift		1	room	new	success	6	
+Swift Foundation .atomic	6.4.4	PHP, Ruby, Perl, shell and Swift		1	short4096	old	error	6	
+Swift Foundation .atomic	6.4.4	PHP, Ruby, Perl, shell and Swift		1	fsize	old	error	6	
+Swift Foundation .atomic	6.4.4	PHP, Ruby, Perl, shell and Swift		1	fullDisk	old	error	6	
+Swift Foundation .atomic	6.4.4	PHP, Ruby, Perl, shell and Swift		2	room	new	success	6	
+Swift Foundation .atomic	6.4.4	PHP, Ruby, Perl, shell and Swift		2	short4096	old	error	6	
+Swift Foundation .atomic	6.4.4	PHP, Ruby, Perl, shell and Swift		2	fsize	old	error	6	
+Swift Foundation .atomic	6.4.4	PHP, Ruby, Perl, shell and Swift		2	fullDisk	old	error	6	

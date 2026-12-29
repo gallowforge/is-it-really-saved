@@ -1,0 +1,110 @@
+{
+ "functions": {
+  "A": 11,
+  "B": 7,
+  "C": 1,
+  "D": 6
+ },
+ "languages": {
+  "JavaScript (Node.js)": {
+   "A": 3,
+   "D": 1
+  },
+  "Python": {
+   "A": 2,
+   "C": 1
+  },
+  "Go": {
+   "B": 1,
+   "D": 4
+  },
+  "Rust, C and C++": {
+   "A": 3,
+   "B": 1
+  },
+  "Java, Kotlin and .NET": {
+   "A": 1,
+   "B": 3,
+   "D": 1
+  },
+  "PHP, Ruby, Perl, shell and Swift": {
+   "A": 2,
+   "B": 2
+  }
+ },
+ "conditions": {
+  "A": {
+   "short4096": {
+    "damaged, success": 11
+   },
+   "fsize": {
+    "damaged, success": 11
+   },
+   "fullDisk": {
+    "kept, error": 7,
+    "kept, success": 1,
+    "damaged, success": 3
+   }
+  },
+  "B": {
+   "short4096": {
+    "damaged, error": 7
+   },
+   "fsize": {
+    "damaged, error": 5,
+    "kept, error": 2
+   },
+   "fullDisk": {
+    "damaged, error": 7
+   }
+  },
+  "C": {
+   "short4096": {
+    "kept, success": 1
+   },
+   "fsize": {
+    "kept, success": 1
+   },
+   "fullDisk": {
+    "kept, success": 1
+   }
+  },
+  "D": {
+   "short4096": {
+    "kept, error": 6
+   },
+   "fsize": {
+    "kept, error": 6
+   },
+   "fullDisk": {
+    "kept, error": 6
+   }
+  }
+ },
+ "all": {
+  "runs": [
+   5052,
+   6646
+  ],
+  "success_over_damage": [
+   [
+    227,
+    227
+   ],
+   [
+    321,
+    321
+   ]
+  ],
+  "kills": 4000,
+  "damaged_by_kill": 7,
+  "kills_A": 1200,
+  "damaged_by_kill_A": 0,
+  "needs_a_larger_write": 2,
+  "damaged_with_nothing_free": 3,
+  "tested_once": 8,
+  "tested_once_kept": 8,
+  "recipes_kept": 3,
+  "recipes": 4
+ }
+}

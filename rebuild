@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# ./rebuild   the numbers, the sheet and the web page again, from data/named.tsv and data/not-named.json
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"; export PYTHONDONTWRITEBYTECODE=1
+python3 page/collect.py > /dev/null
+page/build

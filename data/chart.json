@@ -1,0 +1,4199 @@
+{
+ "numbers": {
+  "n": 68,
+  "A": 14,
+  "B": 10,
+  "C": 1,
+  "D": 43,
+  "named": 43,
+  "held": 25,
+  "held_by": {
+   "A": 11,
+   "B": 7,
+   "C": 1,
+   "D": 6
+  },
+  "runs": 11698,
+  "every": 548,
+  "of": 548,
+  "kills": 4000,
+  "damaged_by_kill": 7,
+  "kills_A": 1200,
+  "damaged_by_kill_A": 0,
+  "needs_a_larger_write": 2,
+  "damaged_with_nothing_free": 3,
+  "tested_once": 8,
+  "tested_once_kept": 8,
+  "recipes_kept": 3,
+  "recipes": 4
+ },
+ "languages": [
+  {
+   "name": "JavaScript (Node.js)",
+   "named": 7,
+   "A": 6,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "n": 11
+  },
+  {
+   "name": "Python",
+   "named": 7,
+   "A": 2,
+   "B": 1,
+   "C": 1,
+   "D": 6,
+   "n": 10
+  },
+  {
+   "name": "Go",
+   "named": 7,
+   "A": 0,
+   "B": 1,
+   "C": 0,
+   "D": 11,
+   "n": 12
+  },
+  {
+   "name": "Rust, C and C++",
+   "named": 8,
+   "A": 3,
+   "B": 3,
+   "C": 0,
+   "D": 6,
+   "n": 12
+  },
+  {
+   "name": "Java, Kotlin and .NET",
+   "named": 6,
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 7,
+   "n": 11
+  },
+  {
+   "name": "PHP, Ruby, Perl, shell and Swift",
+   "named": 8,
+   "A": 2,
+   "B": 2,
+   "C": 0,
+   "D": 8,
+   "n": 12
+  }
+ ],
+ "conditions": {
+  "A": {
+   "short4096": {
+    "damaged, success": 11
+   },
+   "fsize": {
+    "damaged, success": 11
+   },
+   "fullDisk": {
+    "kept, error": 7,
+    "kept, success": 1,
+    "damaged, success": 3
+   }
+  },
+  "B": {
+   "short4096": {
+    "damaged, error": 7
+   },
+   "fsize": {
+    "damaged, error": 5,
+    "kept, error": 2
+   },
+   "fullDisk": {
+    "damaged, error": 7
+   }
+  },
+  "C": {
+   "short4096": {
+    "kept, success": 1
+   },
+   "fsize": {
+    "kept, success": 1
+   },
+   "fullDisk": {
+    "kept, success": 1
+   }
+  },
+  "D": {
+   "short4096": {
+    "kept, error": 6
+   },
+   "fsize": {
+    "kept, error": 6
+   },
+   "fullDisk": {
+    "kept, error": 6
+   }
+  }
+ },
+ "functions": [
+  {
+   "name": "atomically",
+   "version": "2.1.1",
+   "language": "JavaScript (Node.js)",
+   "reported": "https://github.com/fabiospampinato/atomically/pull/18",
+   "runs": [
+    {
+     "way": "async",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 10
+    },
+    {
+     "way": "async",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "success",
+     "n": 10
+    },
+    {
+     "way": "async",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "ended by the signal",
+     "n": 10
+    },
+    {
+     "way": "async",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "async",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 14
+    },
+    {
+     "way": "async",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "success",
+     "n": 14
+    },
+    {
+     "way": "async",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "ended by the signal",
+     "n": 14
+    },
+    {
+     "way": "async",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 14
+    },
+    {
+     "way": "sync",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "sync",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "sync",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "cut",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "sync",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "sync",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "sync",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "sync",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "cut",
+     "said": "success",
+     "n": 11
+    },
+    {
+     "way": "sync",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    }
+   ],
+   "group": "A",
+   "cells": {
+    "short4096": {
+     "after": "cut",
+     "said": "success",
+     "way": ""
+    },
+    "fsize": {
+     "after": "cut",
+     "said": "success",
+     "way": "sync"
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "cacache",
+   "version": "21.0.2",
+   "language": "JavaScript (Node.js)",
+   "reported": "https://github.com/npm/cacache/pull/357",
+   "runs": [
+    {
+     "way": "put.stream",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "put.stream",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "put.stream",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "cut",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "put.stream",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "put.stream",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "put.stream",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "put.stream",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "cut",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "put.stream",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "put",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "put",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "put",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "put",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "put",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "put",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "put",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "put",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    }
+   ],
+   "group": "A",
+   "cells": {
+    "short4096": {
+     "after": "cut",
+     "said": "success",
+     "way": "put.stream"
+    },
+    "fsize": {
+     "after": "cut",
+     "said": "success",
+     "way": "put.stream"
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "write-file-atomic",
+   "version": "8.0.0",
+   "language": "JavaScript (Node.js)",
+   "reported": "https://github.com/npm/write-file-atomic/pull/250",
+   "runs": [
+    {
+     "way": "async",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 10
+    },
+    {
+     "way": "async",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "success",
+     "n": 10
+    },
+    {
+     "way": "async",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "ended by the signal",
+     "n": 10
+    },
+    {
+     "way": "async",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "async",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 14
+    },
+    {
+     "way": "async",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "success",
+     "n": 14
+    },
+    {
+     "way": "async",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "ended by the signal",
+     "n": 14
+    },
+    {
+     "way": "async",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 14
+    },
+    {
+     "way": "sync",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "sync",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "sync",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "cut",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "sync",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "sync",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "sync",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "sync",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "cut",
+     "said": "success",
+     "n": 11
+    },
+    {
+     "way": "sync",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    }
+   ],
+   "group": "A",
+   "cells": {
+    "short4096": {
+     "after": "cut",
+     "said": "success",
+     "way": ""
+    },
+    "fsize": {
+     "after": "cut",
+     "said": "success",
+     "way": "sync"
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "GLib g_file_replace_contents",
+   "version": "2.90.3",
+   "language": "Rust, C and C++",
+   "reported": "https://gitlab.gnome.org/GNOME/glib/-/merge_requests/5589",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "cut",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "empty",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "cut",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "empty",
+     "said": "error",
+     "n": 11
+    }
+   ],
+   "group": "B",
+   "cells": {
+    "short4096": {
+     "after": "cut",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "cut",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "empty",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "jupyter_server atomic_writing",
+   "version": "2.21.3",
+   "language": "Python",
+   "reported": "https://github.com/jupyter-server/jupyter_server/pull/1793",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "cut",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "cut",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    }
+   ],
+   "group": "B",
+   "cells": {
+    "short4096": {
+     "after": "cut",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "cut",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "LLVM writeToOutput",
+   "version": "23.1.8",
+   "language": "Rust, C and C++",
+   "reported": "https://github.com/llvm/llvm-project/pull/217975",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "empty",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "cut",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "empty",
+     "said": "error",
+     "n": 11
+    }
+   ],
+   "group": "B",
+   "cells": {
+    "short4096": {
+     "after": "cut",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "empty",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "@deepseek-ai/dsh-atomic-write",
+   "version": "0.0.1-rc.1",
+   "language": "JavaScript (Node.js)",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Android framework AtomicFile",
+   "version": "17.0.0_r2",
+   "language": "Java, Kotlin and .NET",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "AndroidX Core AtomicFile",
+   "version": "1.20.0",
+   "language": "Java, Kotlin and .NET",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "AndroidX DataStore",
+   "version": "1.3.0",
+   "language": "Java, Kotlin and .NET",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "atomicfile",
+   "version": "1.0.1",
+   "language": "Python",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "atomicwrites",
+   "version": "1.4.1",
+   "language": "Python",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "boltons atomic_save",
+   "version": "26.2.0",
+   "language": "Python",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "containerd/continuity",
+   "version": "0.5.0",
+   "language": "Go",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "CPython importlib _write_atomic",
+   "version": "3.14.10, 3.15.3",
+   "language": "Python",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "dchest/safefile",
+   "version": "855e8d98f185",
+   "language": "Go",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Eclipse JGit LockFile",
+   "version": "8.0.0",
+   "language": "Java, Kotlin and .NET",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Eclipse SafeFileOutputStream",
+   "version": "3.25.0",
+   "language": "Java, Kotlin and .NET",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "fs-write-stream-atomic",
+   "version": "1.0.10",
+   "language": "JavaScript (Node.js)",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "GLib g_file_set_contents",
+   "version": "2.90.3",
+   "language": "Rust, C and C++",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "helm v4 WriteJSONFile",
+   "version": "4.3.3",
+   "language": "Go",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "kubernetes AtomicWriter",
+   "version": "1.38.0",
+   "language": "Go",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "lowdb",
+   "version": "8.0.3",
+   "language": "JavaScript (Node.js)",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "natefinch/atomic",
+   "version": "1.0.1",
+   "language": "Go",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Nette Utils writeAtomic",
+   "version": "4.1.7",
+   "language": "PHP, Ruby, Perl, shell and Swift",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Perl File::AtomicWrite",
+   "version": "1.21",
+   "language": "PHP, Ruby, Perl, shell and Swift",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Perl Path::Tiny spew",
+   "version": "0.152",
+   "language": "PHP, Ruby, Perl, shell and Swift",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "prometheus WriteToTextfile",
+   "version": "1.25.0",
+   "language": "Go",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Rails File.atomic_write",
+   "version": "8.1.4.1",
+   "language": "PHP, Ruby, Perl, shell and Swift",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Ruby PStore ultra_safe",
+   "version": "0.3.0",
+   "language": "PHP, Ruby, Perl, shell and Swift",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "RubyGems AtomicFileWriter",
+   "version": "4.1.4",
+   "language": "PHP, Ruby, Perl, shell and Swift",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Rust atomic-write-file",
+   "version": "0.3.1",
+   "language": "Rust, C and C++",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Rust atomicwrites",
+   "version": "0.4.4",
+   "language": "Rust, C and C++",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Rust cargo-util write_atomic",
+   "version": "0.3.0",
+   "language": "Rust, C and C++",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Rust gix-lock",
+   "version": "27.0.0",
+   "language": "Rust, C and C++",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Rust tempfile persist",
+   "version": "3.27.0",
+   "language": "Rust, C and C++",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 11
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "safer",
+   "version": "6.1.0",
+   "language": "Python",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "setuptools PKG-INFO writer",
+   "version": "84.2.1",
+   "language": "Python",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 10
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "SIL.Core TempFileForSafeWriting (.NET)",
+   "version": "20.1.0",
+   "language": "Java, Kotlin and .NET",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "steno",
+   "version": "4.0.2",
+   "language": "JavaScript (Node.js)",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 5
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 7
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Swift Foundation .atomic",
+   "version": "6.4.4",
+   "language": "PHP, Ruby, Perl, shell and Swift",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "Symfony dumpFile",
+   "version": "8.2.2",
+   "language": "PHP, Ruby, Perl, shell and Swift",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 6
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  },
+  {
+   "name": "tailscale atomicfile",
+   "version": "1.106.8",
+   "language": "Go",
+   "reported": "",
+   "runs": [
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 8
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 1,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 4
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "room",
+     "after": "new",
+     "said": "success",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "short4096",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fsize",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    },
+    {
+     "way": "",
+     "tests": 2,
+     "condition": "fullDisk",
+     "after": "old",
+     "said": "error",
+     "n": 9
+    }
+   ],
+   "group": "D",
+   "cells": {
+    "short4096": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fsize": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    },
+    "fullDisk": {
+     "after": "old",
+     "said": "error",
+     "way": ""
+    }
+   }
+  }
+ ]
+}
