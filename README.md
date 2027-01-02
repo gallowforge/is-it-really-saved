@@ -30,7 +30,7 @@ The rows do not rank languages: each is 10 to 12 functions picked by hand.
 
 The functions with a name are on the sheet and in `data/named.tsv`.
 
-**What to do:** use a named function that kept the old file. That group rests on one kind of test, a save with too little space on one file system. That is not a proof that the function is safe. Or write a new file with a call that goes on until all is written, check every error, also on closing, then rename. In Node.js, `fs.writeFile` and rename; in Python, an ordinary open file and `os.replace`; in Java, `Files.write` and `ATOMIC_MOVE`: all three kept the old file. One bare `os.write` in Python did not.
+**What to do:** use a named function that kept the old file. That group rests on one kind of test, a save with too little space on one file system. That is not a proof that the function is safe. Or write a new file with a call that keeps writing until every byte is written, check every error, also on closing, then rename. That is the part tested here. To survive a loss of power, also sync the file before the rename and the folder after it (see [LWN](https://lwn.net/Articles/457667/)); that was not tested. In Node.js, `fs.writeFile` and rename; in Python, an ordinary open file and `os.replace`; in Java, `Files.write` and `ATOMIC_MOVE`: all three kept the old file when space ran short. One bare `os.write` in Python did not.
 
 **Try your own:** in bash, `(trap '' XFSZ; ulimit -f 5; your-program)` lets no file grow past 5,120 bytes. Save 8,000 bytes over a good file. Look at the file and at what the call said.
 
