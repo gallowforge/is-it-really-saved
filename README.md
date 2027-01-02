@@ -26,6 +26,8 @@ By language:
 | Java, Kotlin and .NET | 11 | 1 | 3 | 0 | 7 |
 | PHP, Ruby, Perl, shell and Swift | 12 | 2 | 2 | 0 | 8 |
 
+The rows do not rank languages: each is 10 to 12 functions picked by hand.
+
 The functions with a name are on the sheet and in `data/named.tsv`.
 
 **What to do:** use a function that kept the old file. Or write a new file with a call that goes on until all is written, check every error, also on closing, then rename. In Node.js, `fs.writeFile` and rename; in Python, an ordinary open file and `os.replace`; in Java, `Files.write` and `ATOMIC_MOVE`: all three kept the old file. One bare `os.write` in Python did not.
