@@ -4,7 +4,7 @@ Of 68 "safe save" functions picked by hand, 14 reported success and left a damag
 
 **The chart:** [one sheet, PDF](public/is-it-really-saved.pdf). Reference chart, not peer reviewed.
 
-![14 of 68 safe save functions said "saved" and left a damaged file when space ran short](public/social.png)
+![14 of 68 hand-picked "safe save" functions said "saved" and left a damaged file when space ran short (Linux, tmpfs)](public/social.png)
 
 ## The result
 
