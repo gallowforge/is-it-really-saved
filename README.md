@@ -2,7 +2,7 @@
 
 Of 68 "safe save" functions picked by hand, 14 reported success and left a damaged file in place of the good one when space ran short. Three of the 14 are named here: write-file-atomic, atomically and cacache. The other 11 are given only as a count, because their projects, as far as we know, have not been told.
 
-**The chart:** [one sheet, PDF](public/is-it-really-saved.pdf). Reference chart, not peer reviewed.
+**The chart:** [one sheet, PDF](public/is-it-really-saved.pdf). Reference chart, not peer reviewed. This is version 1.1; [what was corrected](CHANGES.md).
 
 ![14 of 68 hand-picked "safe save" functions said "saved" and left a damaged file when space ran short (Linux, tmpfs)](public/social.png)
 
@@ -67,11 +67,12 @@ It works out the counts from the two files in `data/` and writes `public/`, byte
 
 | | |
 |---|---|
-| `data/named.tsv` | the functions with a name: version, condition, the file afterwards, what the call said, number of runs, and the public report if there is one |
+| `data/named.tsv` | the functions with a name: version, condition, the file afterwards, what the call said, number of runs, and the public report if there is one. The report for write-file-atomic is the author's own |
 | `data/not-named.json` | the others, as counts, and the totals over all runs |
 | `data/chart.json` | every count on the page, except the 10 separate faults |
 | `data/recount.tsv` | 98 values of the page beside a second count from the raw records, all the same |
 | `page/`, `paper-kit/` | the page, and the kit it is drawn with |
+| `CHANGES.md` | what was corrected after version 1.0 |
 | `SHA256SUMS` | the hash of every file: `sha256sum -c SHA256SUMS` |
 
 In `data/named.tsv`, `tests` is the first or the second set. The conditions: `room`, enough space; `short4096`, 4,096 bytes free; `fsize`, no file above 5,000 bytes; `fullDisk`, nothing free.
