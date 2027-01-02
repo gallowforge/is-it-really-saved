@@ -10,7 +10,7 @@ def social(D):
     N, c, M = D["numbers"], Canvas(1200, "print"), 56; c.h = 630
     c.rect(0, 0, 1200, 630, "surface"); c.text(M, 108, W.TITLE, 66, 600)
     n = c.text(M, 236, str(N["A"]), 104, 600, "alert")
-    c.text(M + n + 22, 188, f'of {N["n"]} “safe save” functions said “saved”', 32, 600); c.text(M + n + 22, 230, "and left a damaged file when space ran short", 32, 600)
+    c.text(M + n + 22, 188, f'of {N["n"]} hand-picked “safe save” functions said “saved”', 32, 600); c.text(M + n + 22, 230, "and left a damaged file when space ran short (Linux, tmpfs)", 32, 600)
     kinds = [g for g in "ABCD" for _ in range(N[g])]; per = 23; gap = 8; s = (1200 - 2 * M - gap * (per - 1)) / per
     for i, k in enumerate(kinds): square(c, M + i % per * (s + gap), 276 + i // per * (s + gap), s, k)
     y = 276 + 3 * (s + gap) + 34; x = M

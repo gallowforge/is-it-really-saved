@@ -46,13 +46,14 @@ def write(out, D, sub, about, credit, notes, kit, alt):
             for c in COND:
                 g = [[r for r in f["runs"] if (r["way"], r["condition"], r["tests"]) == (w, c, t)] for t in (1, 2)]; a = {(r["after"], r["said"]) for x in g for r in x}; assert len(a) == 1, (f["name"], w, c, a); after, said = a.pop()
                 rows += f'<tr><td>{esc(COND[c])}{f", {esc(w)}" if w else ""}</td><td{" class=hot" if after in ("cut", "empty") else ""}>{AFTER[after]}</td><td>{esc({"success": "“saved”", "error": "error"}.get(said, said))}</td><td>{sum(r["n"] for r in g[0])} + {sum(r["n"] for r in g[1])} runs</td></tr>'
-        note = f'<p>The project has a <a href="{f["reported"]}">public report</a> of this.</p>' if f["reported"] else ""
+        own = f["reported"] == W.OWN_REPORT
+        note = "" if not f["reported"] else f'<p>The author reported this: <a href="{W.OWN_REPORT}">pull request {W.OWN_REPORT.rsplit("/", 1)[1]}</a>.</p>' if own else f'<p>The project has a <a href="{f["reported"]}">public report</a> of this.</p>'
         return (f'<details class="r"><summary>{tile(f["group"])}<span><b>{esc(f["name"])}</b><small>{esc(f["version"])}</small></span><span>{esc(f["language"])}</span></summary>'
                 f'<div class="rec"><table><thead><tr><th scope="col">Condition</th><th scope="col">The file afterwards</th><th scope="col">What the call said</th><th scope="col">First + second tests</th></tr></thead><tbody>{rows}</tbody></table>{note}</div></details>')
     keys = "".join(f'<li>{q.svg(" aria-hidden=\"true\"")}{esc(w)}</li>' for q, w in legend())
     lines = "".join(f'<tr><th scope="row">{esc(r[0])}</th>' + "".join(f'<td>{v}</td>' for v in r[1:]) + "</tr>" for r in table(D))
     lang = f'<section class="wrap lang" aria-label="By language"><h2>By language</h2><table><thead><tr>{"".join(f"<th scope=col>{esc(h).replace(chr(10), "<br>")}</th>" for h in HEAD[:2])}{"".join(f"<th scope=col>{tile(g)}<span>{esc(h).replace(chr(10), "<br>")}</span></th>" for g, h in zip("ABCD", HEAD[2:]))}</tr></thead><tbody>{lines}</tbody></table></section>'
-    body = (f'<header class="wrap post-head"><p class="sect-no">Reference chart</p><h1>{W.TITLE}</h1><p class="sub">{esc(sub)}</p><p class="dated"><time datetime="{W.DATE}">{W.DATE_LONG}</time></p><p class="credit">{link(credit[1])}</p></header>'
+    body = (f'<header class="wrap post-head"><p class="sect-no">Reference chart</p><h1>{W.TITLE}</h1><p class="sub">{esc(sub)}</p><p class="dated"><time datetime="{W.DATE}">{W.DATE_LONG}</time> · {W.VERSION}</p><p class="credit">{link(credit[1])}</p></header>'
             f'<section class="wrap" aria-label="The chart"><div class="sheet" role="img" aria-label="{html.escape(alt)} The functions are listed below.">{draw(D, True).svg(" class=\"w\"")}{draw(D, False).svg(" class=\"n\"")}</div><ul class="keys">{keys}</ul><p class="how">{esc(W.READ)}</p></section>{lang}'
             f'<section class="wrap notes" aria-label="Notes">' + "".join(f"<div><h2>{h}</h2><p>{link(t)}</p></div>" for h, t in notes) + "</section>"
             f'<section class="wrap recs" aria-label="The records"><h2>The {N["named"]} functions with a name here</h2><p>Open a row for every condition and the number of runs. The other {N["held"]} are not named yet.</p>{"".join(rec(f) for f in D["functions"])}</section>')
