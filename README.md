@@ -1,6 +1,6 @@
 # Is it really saved?
 
-Of 68 "safe save" functions picked by hand, 14 reported success and left a damaged file in place of the good one when space ran short.
+Of 68 "safe save" functions picked by hand, 14 reported success and left a damaged file in place of the good one when space ran short. Three of the 14 are named here: write-file-atomic, atomically and cacache. The other 11 are given only as a count, because their projects, as far as we know, have not been told.
 
 **The chart:** [one sheet, PDF](public/is-it-really-saved.pdf). Reference chart, not peer reviewed.
 
