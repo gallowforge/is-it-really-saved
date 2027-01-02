@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""collect.py   from data/named.tsv (the runs of the functions with a name here) and data/not-named.json (the others, only as counts) to data/chart.json, everything the page says in numbers or names."""
+"""collect.py   from data/named.tsv (the runs of the functions with a name here) and data/not-named.json (the others, only as counts) to data/chart.json, every name and count on the page, except the 10 separate faults (typed in page/words.py)."""
 import csv, json
 from collections import Counter
 from pathlib import Path

@@ -1,4 +1,4 @@
-"""The words of the page. Numbers come in through the braces, from data/chart.json; page/build.py fills them and counts the words.
+"""The words of the page. Counts come in through the braces, from data/chart.json, except FAULTS below; page/build.py fills them and counts the words.
 {{key|text}} is a link of LINKS."""
 TITLE = "Is it really saved?"
 SLUG = "is-it-really-saved"

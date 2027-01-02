@@ -61,7 +61,7 @@ That a write may store less than asked is [documented](https://man7.org/linux/ma
 ./rebuild
 ```
 
-It works out every number from the two files in `data/` and writes `public/`, byte for byte as it is here. Needs Linux on x86-64 with `systemd`, Python 3.12 or later and [`uv`](https://docs.astral.sh/uv/); the first time it fetches the pinned tools of `paper-kit/`. On 29 December 2026 we cloned this copy into an empty folder, on the same machine: `./rebuild` gave every file as it is here. Not repeated that way: the runs of the functions themselves, and anything on another machine or another Linux.
+It works out the counts from the two files in `data/` and writes `public/`, byte for byte as it is here. One count is not in these files: the 10 separate faults were read in the source and are typed in `page/words.py`. Needs Linux on x86-64 with `systemd`, Python 3.12 or later and [`uv`](https://docs.astral.sh/uv/); the first time it fetches the pinned tools of `paper-kit/`. On 29 December 2026 we cloned this copy into an empty folder, on the same machine: `./rebuild` gave every file as it is here. Not repeated that way: the runs of the functions themselves, and anything on another machine or another Linux.
 
 ## Where things are
 
@@ -69,7 +69,7 @@ It works out every number from the two files in `data/` and writes `public/`, by
 |---|---|
 | `data/named.tsv` | the functions with a name: version, condition, the file afterwards, what the call said, number of runs, and the public report if there is one |
 | `data/not-named.json` | the others, as counts, and the totals over all runs |
-| `data/chart.json` | everything that the page says in numbers |
+| `data/chart.json` | every count on the page, except the 10 separate faults |
 | `data/recount.tsv` | 98 values of the page beside a second count from the raw records, all the same |
 | `page/`, `paper-kit/` | the page, and the kit it is drawn with |
 | `SHA256SUMS` | the hash of every file: `sha256sum -c SHA256SUMS` |

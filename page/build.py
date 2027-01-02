@@ -1,4 +1,4 @@
-"""The page, from data/chart.json: page/build [--data FILE] [--out FOLDER]. One sheet for print and one web page. No number is typed in the words."""
+"""The page, from data/chart.json: page/build [--data FILE] [--out FOLDER]. One sheet for print and one web page. The counts come from chart.json; the sizes in bytes and the 10 separate faults are typed in words.py."""
 import argparse, json, os, re, subprocess, sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; KIT = Path(os.environ["PAPER_KIT"]); sys.path[:0] = [str(KIT), str(HERE)]
